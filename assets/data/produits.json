@@ -1,0 +1,110 @@
+[
+  {
+    "id": "p1",
+    "nom": "T-shirt coton",
+    "categorie": "Vêtements",
+    "prix": 19.99,
+    "description": "T-shirt 100% coton bio, doux et respirant. Idéal au quotidien.",
+    "emoji": "👕",
+    "couleur": 4284389555
+  },
+  {
+    "id": "p2",
+    "nom": "Jeans slim",
+    "categorie": "Vêtements",
+    "prix": 49.99,
+    "description": "Jean slim stretch confortable, coupe moderne.",
+    "emoji": "👖",
+    "couleur": 4281413962
+  },
+  {
+    "id": "p3",
+    "nom": "Robe d'été",
+    "categorie": "Vêtements",
+    "prix": 34.9,
+    "description": "Robe légère et fleurie, parfaite pour les beaux jours.",
+    "emoji": "👗",
+    "couleur": 4290225154
+  },
+  {
+    "id": "p4",
+    "nom": "Veste en cuir",
+    "categorie": "Vêtements",
+    "prix": 129.99,
+    "description": "Veste en cuir véritable, style rock intemporel.",
+    "emoji": "🧥",
+    "couleur": 4288958913
+  },
+  {
+    "id": "p5",
+    "nom": "Baskets blanches",
+    "categorie": "Chaussures",
+    "prix": 59.99,
+    "description": "Baskets minimalistes en cuir blanc, très confortables.",
+    "emoji": "👟",
+    "couleur": 4293192384
+  },
+  {
+    "id": "p6",
+    "nom": "Bottines en cuir",
+    "categorie": "Chaussures",
+    "prix": 89.99,
+    "description": "Bottines en cuir pour homme, élégantes et robustes.",
+    "emoji": "🥾",
+    "couleur": 4286397935
+  },
+  {
+    "id": "p7",
+    "nom": "Sandales été",
+    "categorie": "Chaussures",
+    "prix": 24.99,
+    "description": "Sandales ouvertes légères, parfaites pour la plage.",
+    "emoji": "🩴",
+    "couleur": 4285005512
+  },
+  {
+    "id": "p8",
+    "nom": "Sac à main",
+    "categorie": "Accessoires",
+    "prix": 45.0,
+    "description": "Sac à main spacieux avec bandoulière amovible.",
+    "emoji": "👜",
+    "couleur": 4287298474
+  },
+  {
+    "id": "p9",
+    "nom": "Casquette",
+    "categorie": "Accessoires",
+    "prix": 15.99,
+    "description": "Casquette ajustable avec broderie logo.",
+    "emoji": "🧢",
+    "couleur": 4284124569
+  },
+  {
+    "id": "p10",
+    "nom": "Montre classique",
+    "categorie": "Accessoires",
+    "prix": 99.99,
+    "description": "Montre à bracelet en acier, cadran élégant.",
+    "emoji": "⌚",
+    "couleur": 4289794867
+  },
+  {
+    "id": "p11",
+    "nom": "Lunettes de soleil",
+    "categorie": "Accessoires",
+    "prix": 29.99,
+    "description": "Lunettes de soleil à verres polarisés, protection UV.",
+    "emoji": "🕶️",
+    "couleur": 4288434931
+  },
+  {
+    "id": "p12",
+    "nom": "Écharpe en laine",
+    "categorie": "Accessoires",
+    "prix": 18.5,
+    "description": "Écharpe chaude en laine, douce au toucher.",
+    "emoji": "🧣",
+    "couleur": 4287127300
+  }
+]
